@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Hermosas">
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".activities.RegisterActivity" android:windowSoftInputMode="adjustResize" />
+
+        <!-- Customer Activities -->
+        <activity android:name=".activities.customer.CustomerDashboardActivity" />
+        <activity android:name=".activities.customer.MakeReservationActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".activities.customer.MyReservationsActivity" />
+        <activity android:name=".activities.customer.ReservationDetailActivity" />
+
+        <!-- Admin Activities -->
+        <activity android:name=".activities.admin.AdminDashboardActivity" />
+        <activity android:name=".activities.admin.ManageReservationsActivity" />
+        <activity android:name=".activities.admin.ReservationDetailAdminActivity" />
+        <activity android:name=".activities.admin.ManageSlotsActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".activities.admin.ReportsActivity" />
+
+        <activity android:name=".MainActivity" android:exported="false" />
+    </application>
+
+</manifest>

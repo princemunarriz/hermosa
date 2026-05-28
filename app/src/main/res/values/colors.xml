@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#3E2723</color>
+    <color name="brand_primary">#5C3D2E</color>
+    <color name="brand_medium">#7A5C4A</color>
+    <color name="brand_light">#C4A882</color>
+    <color name="brand_cream">#F5F0EB</color>
+    <color name="brand_white">#FFFFFF</color>
+    <color name="brand_surface">#FAF7F4</color>
+    <color name="brand_divider">#E8DDD4</color>
+    <color name="brand_error">#B00020</color>
+    <color name="brand_success">#2E7D32</color>
+    <color name="brand_text_primary">#2C1810</color>
+    <color name="brand_text_secondary">#6D4C41</color>
+    <color name="brand_text_hint">#A1887F</color>
+
+    <!-- Standard Android colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Hermosas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="colorOnPrimary">@color/brand_white</item>
+        <item name="colorSecondary">@color/brand_light</item>
+        <item name="colorSecondaryVariant">@color/brand_medium</item>
+        <item name="colorOnSecondary">@color/brand_white</item>
+        <item name="colorSurface">@color/brand_surface</item>
+        <item name="android:colorBackground">@color/brand_cream</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+
+<!-- Example of the branding applied in themes.xml -->
+    <!-- <style name="Theme.Hermosas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="android:colorBackground">@color/brand_cream</item>
+
+    </style> -->
+
+</resources>

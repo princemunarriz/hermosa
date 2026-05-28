@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Hermosa Eventplace</string>
+    <string name="splash_slogan">Your story. our setting.</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in to your account</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="password_helper">Minimum 6 characters</string>
+    <string name="create_account_button">CREATE ACCOUNT</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_msg">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <!-- Reservation Strings -->
+    <string name="new_reservation">New Reservation</string>
+    <string name="event_information">EVENT INFORMATION</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="email">Email</string>
+    <string name="event_type">Event Type</string>
+    <string name="number_of_guests">Number of Guests</string>
+    <string name="max_guests_helper">Maximum 200 persons</string>
+    <string name="package_type">Package Type</string>
+    <string name="extension_hours">Extension Hours</string>
+    <string name="default_zero">0</string>
+    <string name="schedule_availability">SCHEDULE &amp; AVAILABILITY</string>
+    <string name="select_date_instruction">Select a date to check availability</string>
+    <string name="selected_date">Selected Date</string>
+    <string name="event_time">Event Time</string>
+    <string name="additional_notes">ADDITIONAL NOTES</string>
+    <string name="notes_hint">Notes / Special Requests</string>
+    <string name="booking_summary">Booking Summary</string>
+    <string name="label_package">Package</string>
+    <string name="label_time_window">Time Window</string>
+    <string name="label_guests">Guests</string>
+    <string name="label_extension">Extension</string>
+    <string name="label_total_amount">Total Amount</string>
+    <string name="placeholder_dash">-</string>
+    <string name="placeholder_price_zero">₱0</string>
+    <string name="submit_reservation">SUBMIT RESERVATION</string>
+
+    <!-- Admin Dashboard Strings -->
+    <string name="admin_panel">Admin Panel</string>
+    <string name="administrator_dashboard">Administrator Dashboard</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="manage_reservations">Manage Reservations</string>
+    <string name="manage_reservations_desc">View and update all bookings</string>
+    <string name="manage_availability">Manage Availability</string>
+    <string name="manage_availability_desc">Block or open event dates</string>
+    <string name="view_reports">View Reports</string>
+    <string name="view_reports_desc">Booking statistics and summaries</string>
+    <string name="label_total">Total</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_confirmed">Confirmed</string>
+    <string name="notifications">Notifications</string>
+    <string name="no_notifications">You have no new notifications.</string>
+
+    <!-- Customer Dashboard Strings -->
+    <string name="greeting_hello">Hello!</string>
+    <string name="ready_to_plan">Ready to plan your event?</string>
+    <string name="book_now">Book Now</string>
+    <string name="new_booking">New Booking</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="check_dates">Check Dates</string>
+    <string name="my_profile">My Profile</string>
+    <string name="recent_bookings">Recent Bookings</string>
+    <string name="view_all">View All</string>
+    <string name="no_bookings_yet">No bookings yet.</string>
+</resources>
